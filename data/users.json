@@ -5,5 +5,12 @@
         "encryption_salt": "b1oLXFT7seUB+zjiRJYtxw==",
         "data_file": "testas_passwords.csv",
         "encrypted_file": "testas_passwords.csv.enc"
+    },
+    "jonas": {
+        "password_hash": "Ma7q6Pc4n2lJH+ncUhq9tWovDKZUtUJtXU9C79GHUIw=",
+        "auth_salt": "C8FKXcaORtY4/hCJ5A3aCA==",
+        "encryption_salt": "qiMJ3sIqse2yM+yPQ3Yo/A==",
+        "data_file": "jonas_passwords.csv",
+        "encrypted_file": "jonas_passwords.csv.enc"
     }
 }
