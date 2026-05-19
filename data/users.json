@@ -1,0 +1,9 @@
+{
+    "testas": {
+        "password_hash": "FmjI92rcqqrvInOdQCt9UhvDHRvm+LRJP9eKbTECvio=",
+        "auth_salt": "WUYztjN+PzW9BXkcyIDCEQ==",
+        "encryption_salt": "b1oLXFT7seUB+zjiRJYtxw==",
+        "data_file": "testas_passwords.csv",
+        "encrypted_file": "testas_passwords.csv.enc"
+    }
+}
